@@ -1,0 +1,93 @@
+export const categories = [
+  {
+    id: 1,
+    title: "Çimento & Harç",
+    slug: "cimento-harc",
+    image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=600&auto=format&fit=crop",
+  },
+  {
+    id: 2,
+    title: "Yalıtım Malzemeleri",
+    slug: "yalitim",
+    image: "https://images.unsplash.com/photo-1621251844781-a67b58c53842?q=80&w=600&auto=format&fit=crop",
+  },
+  {
+    id: 3,
+    title: "Boya & Astar",
+    slug: "boya-astar",
+    image: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?q=80&w=600&auto=format&fit=crop",
+  },
+  {
+    id: 4,
+    title: "Hırdavat & El Aletleri",
+    slug: "hirdavat",
+    image: "https://images.unsplash.com/photo-1581235720704-06d3acfcb363?q=80&w=600&auto=format&fit=crop",
+  },
+];
+
+export const products = [
+  {
+    id: 1,
+    title: "Portland Çimento 50kg",
+    price: 180.00,
+    category: "cimento-harc",
+    image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=600&auto=format&fit=crop",
+    description: "Yüksek dayanıklı Portland çimento.",
+  },
+  {
+    id: 2,
+    title: "Dış Cephe Boyası 15L",
+    price: 1250.00,
+    category: "boya-astar",
+    image: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?q=80&w=600&auto=format&fit=crop",
+    description: "Silikonlu, su itici özellikli dış cephe boyası.",
+  },
+  {
+    id: 3,
+    title: "Taş Yünü Levha 5cm",
+    price: 85.00,
+    category: "yalitim",
+    image: "https://images.unsplash.com/photo-1621251844781-a67b58c53842?q=80&w=600&auto=format&fit=crop",
+    description: "Isı ve ses yalıtımı için taş yünü levha.",
+  },
+  {
+    id: 4,
+    title: "Seramik Yapıştırıcı 25kg",
+    price: 120.00,
+    category: "cimento-harc",
+    image: "https://images.unsplash.com/photo-1590082875373-c6194b155663?q=80&w=600&auto=format&fit=crop",
+    description: "Yüksek performanslı seramik yapıştırıcısı.",
+  },
+  {
+    id: 5,
+    title: "Akülü Matkap Seti",
+    price: 3450.00,
+    category: "hirdavat",
+    image: "https://images.unsplash.com/photo-1504148455328-c376907d081c?q=80&w=600&auto=format&fit=crop",
+    description: "Profesyonel kullanım için 18V akülü matkap.",
+  },
+  {
+    id: 6,
+    title: "İç Cephe Astarı 10L",
+    price: 450.00,
+    category: "boya-astar",
+    image: "https://images.unsplash.com/photo-1595428774223-ef52624120d2?q=80&w=600&auto=format&fit=crop",
+    description: "Boya sarfiyatını azaltan iç cephe astarı.",
+  },
+  {
+    id: 7,
+    title: "Su Yalıtım Membranı",
+    price: 890.00,
+    category: "yalitim",
+    image: "https://images.unsplash.com/photo-1621251844781-a67b58c53842?q=80&w=600&auto=format&fit=crop",
+    description: "Bitümlü su yalıtım örtüsü.",
+  },
+  {
+    id: 8,
+    title: "Demir Kesme Makası",
+    price: 650.00,
+    category: "hirdavat",
+    image: "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?q=80&w=600&auto=format&fit=crop",
+    description: "Yüksek mukavemetli çelikten üretilmiş makas.",
+  },
+];
